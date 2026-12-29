@@ -1,7 +1,5 @@
 SSH Sentinel – Login Attempt Analyzer
 
-Video Demo: <...>
-
 Description:
 
 SSH Sentinel is a Python command-line application designed to analyze SSH authentication log files and identify potentially suspicious IP addresses based on repeated failed login attempts.
